@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "odin-vendor-risk"
+version = "1.0.0"
+description = "O.D.I.N. — Third-Party Vendor Cyber Risk Assessment System (TPRM, Supply Chain Due Diligence & Vendor Security Gate + JSON-RPC 2.0 MCP Server)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [
+    {name = "Mr. Girish Ramesh Kukreja, Cybersecurity Researcher"}
+]
+keywords = ["tprm", "vendor-risk", "supply-chain-security", "iso27001", "nist-800-161", "dora", "rbi", "mcp"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Information Technology",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Security",
+]
+dependencies = []
+
+[project.scripts]
+odin = "odin_tprm.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["odin_tprm*"]

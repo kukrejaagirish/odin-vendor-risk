@@ -1,0 +1,79 @@
+{
+  "vendor_id": "VND-2008",
+  "name": "AegisVault Enterprise Cloud",
+  "tier": "Tier-1",
+  "category": "Core Banking & Identity SaaS",
+  "jurisdiction": "IN",
+  "data_classifications": [
+    "PII",
+    "PCI",
+    "FINANCIAL"
+  ],
+  "allowed_jurisdictions": [
+    "IN",
+    "US",
+    "EU",
+    "UK",
+    "SG"
+  ],
+  "single_vendor_concentration_pct": 25.0,
+  "certifications": [
+    {
+      "name": "SOC 2 Type II",
+      "status": "valid",
+      "valid": true,
+      "expiry_date": "2027-09-30",
+      "scope": "Global Production SaaS & KMS"
+    },
+    {
+      "name": "ISO/IEC 27001:2022",
+      "status": "valid",
+      "valid": true,
+      "expiry_date": "2027-11-15",
+      "scope": "ISMS & Cloud Operations"
+    }
+  ],
+  "cves": [
+    {
+      "cve_id": "CVE-2025-21410",
+      "cvss": 9.8,
+      "patched": true,
+      "component": "API Gateway",
+      "description": "Patched within 24 hours of advisory"
+    }
+  ],
+  "breach_history": [],
+  "security_posture": {
+    "encryption_at_rest": true,
+    "encryption_in_transit": true,
+    "sso_enforced": true,
+    "mfa_enforced": true,
+    "bcp_tested": true,
+    "rto_hours": 2.0,
+    "rpo_hours": 0.5
+  },
+  "subprocessors": [
+    {
+      "name": "AWS Mumbai (ap-south-1)",
+      "service": "Primary Cloud Infrastructure",
+      "jurisdiction": "IN",
+      "data_classifications": [
+        "PII",
+        "PCI",
+        "FINANCIAL"
+      ],
+      "approved": true,
+      "concentration_risk": false
+    },
+    {
+      "name": "Cloudflare Enterprise",
+      "service": "WAF & DDoS Mitigation",
+      "jurisdiction": "EU",
+      "data_classifications": [
+        "PII"
+      ],
+      "approved": true,
+      "concentration_risk": false
+    }
+  ]
+}

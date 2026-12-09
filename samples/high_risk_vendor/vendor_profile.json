@@ -1,0 +1,94 @@
+{
+  "vendor_id": "VND-1042",
+  "name": "VortexPay Cloud SaaS",
+  "tier": "Tier-1",
+  "category": "Payment Gateway & PII Processing",
+  "jurisdiction": "US",
+  "data_classifications": [
+    "PII",
+    "PCI",
+    "FINANCIAL"
+  ],
+  "allowed_jurisdictions": [
+    "IN",
+    "US",
+    "EU",
+    "UK",
+    "SG"
+  ],
+  "single_vendor_concentration_pct": 82.0,
+  "certifications": [
+    {
+      "name": "SOC 2 Type II",
+      "status": "expired",
+      "valid": false,
+      "expiry_date": "2025-06-30",
+      "scope": "Core Payment API"
+    },
+    {
+      "name": "ISO/IEC 27001",
+      "status": "missing",
+      "valid": false,
+      "expiry_date": null,
+      "scope": ""
+    }
+  ],
+  "cves": [
+    {
+      "cve_id": "CVE-2025-29927",
+      "cvss": 9.1,
+      "patched": false,
+      "component": "Next.js Edge Auth Middleware",
+      "description": "Authorization bypass allowing unauthenticated access to tenant PII endpoints"
+    },
+    {
+      "cve_id": "CVE-2024-3094",
+      "cvss": 10.0,
+      "patched": false,
+      "component": "OpenSSH / liblzma Bastion Host",
+      "description": "Critical remote code execution exposure on production jump hosts"
+    }
+  ],
+  "breach_history": [
+    {
+      "incident_id": "INC-2026-041",
+      "date": "2026-05-14",
+      "months_ago": 7,
+      "disclosed": false,
+      "remediation_attested": false,
+      "summary": "Unauthorized S3 bucket exposure containing customer KYC records"
+    }
+  ],
+  "security_posture": {
+    "encryption_at_rest": false,
+    "encryption_in_transit": true,
+    "sso_enforced": false,
+    "mfa_enforced": false,
+    "bcp_tested": false,
+    "rto_hours": 48.0,
+    "rpo_hours": 24.0
+  },
+  "subprocessors": [
+    {
+      "name": "ShadowAnalytics LLC",
+      "service": "Transaction Telemetry & Fraud Scoring",
+      "jurisdiction": "UNKNOWN",
+      "data_classifications": [
+        "PII",
+        "PCI"
+      ],
+      "approved": false,
+      "concentration_risk": true
+    },
+    {
+      "name": "NovaDataVault",
+      "service": "Cold Archive Storage",
+      "jurisdiction": "RU",
+      "data_classifications": [
+        "FINANCIAL"
+      ],
+      "approved": false,
+      "concentration_risk": false
+    }
+  ]
+}
